@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Platfom
+  - Trunk
+  - Obstacle
+  - Goblin
+  - Coin
+  - Stone
+  - Magnet
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Platform
+  - Water
+  - UI
+  - Obstacle
+  - Item
+  - Soot
+  - Ground
+  - Player
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: BackGround
+    uniqueID: 4272361261
+    locked: 0
+  - name: Ground
+    uniqueID: 1006185771
+    locked: 0
+  - name: Front
+    uniqueID: 11114763
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: New Layer 4
+    uniqueID: 791025401
+    locked: 0
